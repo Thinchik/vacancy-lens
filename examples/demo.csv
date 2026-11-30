@@ -1,0 +1,5 @@
+source_id,published_on,role,city,salary_min,skills
+demo-001,2026-11-01,Python-разработчик,Москва,120000,Python|SQL|Docker
+demo-002,2026-11-03,Аналитик данных,Удалённо,90000,Python|SQL|Pandas
+demo-003,2026-11-05,Разработчик серверной части,Санкт-Петербург,140000,Python|PostgreSQL|Docker
+demo-004,2026-11-07,Инженер по автоматизации тестирования,Удалённо,,Python|Pytest|Git
